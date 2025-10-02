@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="calculadora_icon.png" type="image/x-icon">
+    <title>Minha Calculadora</title>
+
+</head>
+<body style="background-color: rgb(178, 178, 255)">
+    <div class="container">
+        <h1 class="main-font">Calculadora</h1>
+        <input type="tel" name="num" id="numID" maxlength="3">
+        
+        <select id="selectID">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">x</option>
+            <option value="/">÷</option>
+        </select>
+        
+        <input type="tel" name="num2" id="num2ID" maxlength="3">
+        <h2 style="font-size: 50px;" id="respostaID" hidden></h2><br>
+        <button class="calc-button" id="buttonID" onclick="calcular();">Calcular</button>
+        <button class="clear-button" onclick="clearEntrys();" id="clearID">Clear</button>
+        <button class="return-button" id="returnID" onclick="retrieveData();" hidden>Refazer</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
