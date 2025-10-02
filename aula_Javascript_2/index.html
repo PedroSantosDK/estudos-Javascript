@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Termo</title>
+</head>
+<body>
+    <div class="container">
+        <h1 id="resp">Termo</h1>
+            <input class="myEntry" type="text" id="ent0ID" maxlength="1" autocomplete="off">
+            <input class="myEntry" type="text" id="ent1ID" maxlength="1" autocomplete="off">
+            <input class="myEntry" type="text" id="ent2ID" maxlength="1" autocomplete="off">
+            <input class="myEntry" type="text" id="ent3ID" maxlength="1" autocomplete="off"><br>
+            <button class="sendButton" id="sendID" onclick="slaoq();">enviar</button>
+    </div>    
+
+    <script src="script.js"></script>
+    <script src="script2.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        Swal.fire({
+            title: "Tutorial",
+            icon: "info",
+            html: `<div>
+                <h5 style="color: green;">Letra Verde: Acertou a posição.</h5><h5 style="color: orange;">Letra Amarela: Tem na palavra, posição errada.</h5><h5 style="color: "gray;">Letra Cinza: Não tem na palavra.</h5></div>`,
+        });
+    </script>
+
+</body>
+</html>
